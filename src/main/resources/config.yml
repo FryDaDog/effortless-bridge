@@ -1,0 +1,72 @@
+# Effortless Bridge
+#
+# Admins can also change most of this in game, from the server settings in the mod's radial menu.
+# After editing this file, run /effortlessbridge reload.
+
+# How far away survival players can build, in blocks.
+max-reach: 32
+
+# How much further away players can be when they build. The mod lets players anchor a preview and walk around it
+# before placing it. Ordinary clicking is still limited by max-reach, but a cheat client could make use of this too.
+# 0 means players have to come back within reach.
+anchor-distance: 64
+
+# The most blocks a survival player can place or break in one go.
+max-blocks-placed: 2000
+
+# Whether survival players can break blocks with build modes. Ordinary mining is not affected.
+allow-survival-break: true
+
+# Whether survival players use up items for the blocks they place.
+# If this is off, blocks are free, and breaking them again yields items out of nothing.
+require-items-in-survival: true
+
+# Whether to ask other plugins (WorldGuard, GriefPrevention, CoreProtect, ...) about every single block.
+# If this is off, players can build in protected areas, and nothing gets logged.
+respect-protection-plugins: true
+
+# Never treat players who join through Geyser or Floodgate as mod users.
+ignore-geyser-players: true
+
+# NeoForge clients with Effortless Building refuse to join a server that does not negotiate with them.
+# This makes the server do so. Fabric and unmodded clients ignore it, and Bedrock players never get to see it.
+# If this is off, only Fabric clients can use the mod here, and NeoForge clients that have it cannot join.
+neoforge-handshake: true
+
+# Before 26.4.1, the server cannot see which other mods NeoForge players have. If their game crashes with
+# "Cannot get config value before config is loaded", add the id of the mod that is to blame here.
+neoforge-config-mods: []
+
+# How many requests (builds, undos, ...) per second to accept from each player.
+max-operations-per-second: 10
+
+survival:
+  # The longest side of a single shape.
+  max-blocks-per-axis: 64
+  # The largest area a mirror or radial mirror can cover, across.
+  max-mirror-size: 256
+  max-array-count: 64
+  max-array-offset: 64
+  # Only allow breaking and replacing blocks that the player has placed since joining.
+  only-break-blocks-placed-in-session: true
+  # Refuse to break blocks harder than this. Obsidian is 50, stone is 1.5. -1 means no limit.
+  max-hardness: -1
+  # Require a suitable tool somewhere in the inventory for blocks that need one.
+  require-tools: false
+  # Wear out that tool, or else the one in hand.
+  use-durability: false
+
+creative:
+  max-reach: 200
+  # Everything is placed within one tick. Expect a short freeze when someone uses up all of this.
+  max-blocks-placed: 50000
+  max-blocks-per-axis: 1000
+  max-mirror-size: 256
+  max-array-count: 256
+  max-array-offset: 256
+
+messages:
+  # Greet each player who has the mod, once.
+  welcome: true
+  # Explain build modes to each player the first time they pick one.
+  build-mode-hint: true

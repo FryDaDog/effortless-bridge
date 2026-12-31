@@ -1,0 +1,25 @@
+name: EffortlessBridge
+version: '${version}'
+main: dev.effortlessbridge.EffortlessBridge
+# The oldest supported version. Newer servers accept it, but older ones refuse anything newer than themselves.
+api-version: '1.21'
+description: Server side of the Effortless Building 4.4 mod for Paper 1.21 to 26.4
+# Plugin names are case-sensitive, and Floodgate's is written in lower case.
+softdepend: [floodgate, Geyser-Spigot]
+
+commands:
+  effortlessbridge:
+    description: Manage Effortless Bridge
+    usage: /<command> <reload|status>
+    permission: effortlessbridge.admin
+
+permissions:
+  effortlessbridge.use:
+    description: Build with Effortless Building
+    default: true
+  effortlessbridge.bypasslimits:
+    description: Use the creative limits, and none of the survival breaking rules, in every game mode
+    default: false
+  effortlessbridge.admin:
+    description: Reload the configuration, and edit it from the mod's own settings screen
+    default: op
