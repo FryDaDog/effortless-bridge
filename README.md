@@ -6,11 +6,27 @@ I originally made this plugin for my SMP server with friends. Most of them used 
 
 If you have a Paper server and want to use this mod while still allowing non-modded clients to join, then this plugin is for you.
 
+![The same wall built on a server without and with Effortless Bridge](art/gallery/1-before-and-after.png)
+
 ## Features
 
 - Compatible with non-modded clients
 - Works like the mod (except for the Randomizer Tool)
 - Compatible with claims plugins
+
+## Screenshots
+
+A tower built with the mod on a Paper server:
+
+![A tower, with Effortless Bridge in the plugin list](art/gallery/2-on-a-paper-server.png)
+
+The same tower seen by a player who doesn't have the mod:
+
+![The tower seen by a player without the mod](art/gallery/3-seen-without-the-mod.png)
+
+A wall going through spawn. The protected blocks get skipped:
+
+![A wall with a gap around the protected spawn](art/gallery/4-protected-spawn.png)
 
 ## Installation
 
